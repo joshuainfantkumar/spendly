@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Spendly",
+  "short_name": "Spendly",
+  "description": "A private, free daily money tracker that works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121211",
+  "theme_color": "#121211",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
